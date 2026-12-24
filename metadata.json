@@ -1,0 +1,6 @@
+{
+  "name": "Mouyyean Cheat Blog",
+  "description": "Personal technology blog featuring articles on web development, engineering lessons, CV, and a Supabase-powered admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

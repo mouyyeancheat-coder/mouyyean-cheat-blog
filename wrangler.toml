@@ -1,0 +1,18 @@
+name = "mouyyean-cheat-blog"
+main = "worker/index.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "mouyyean-blog-media"
+
+[vars]
+# Configure these in Cloudflare Dashboard -> Workers -> Settings -> Variables & Secrets:
+# SUPABASE_URL = "https://your-project-ref.supabase.co"
+# SUPABASE_ANON_KEY = "your-publishable-or-anon-key"
+# PUBLIC_CDN_BASE = ""
